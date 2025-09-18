@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generadores de Colores RGB</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Generadores de Colores</h1>
+        <div id="colorDisplay" class="colorDisplay"></div>
+        <div class="sliders">
+            <label> R: <input type ="range"min="0" max="255" id="rRange"></label>
+            <label> G: <input type ="range"min="0" max="255" id="gRange"></label>
+            <label> B: <input type ="range"min="0" max="255" id="bRange"></label>
+        </div>
+        <P id="rgbValue">RGB(0,0,0)</P>
+        <button id="copyButton">copiar</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
